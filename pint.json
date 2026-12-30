@@ -1,8 +1,5 @@
 {
     "preset": "empty",
-    "notPath": [
-        "Template.php"
-    ],
     "rules": {
         "@PSR1": true,
         "@PSR2": true,
@@ -819,16 +816,17 @@
                 "isNull": "self",
                 "isTrue": "self",
                 "isFalse": "self",
+                "markTestSkipped": "self",
                 "isList": "self",
-                "isEmpty": "self",
                 "containsEqual": "self",
                 "containsIdentical": "self",
-                "greaterThan": "self",
-                "lessThan": "self",
-                "stringStartsWith": "self",
-                "stringEndsWith": "self",
+                "directoryExists": "self",
                 "fileExists": "self",
-                "directoryExists": "self"
+                "greaterThan": "self",
+                "isEmpty": "self",
+                "lessThan": "self",
+                "stringEndsWith": "self",
+                "stringStartsWith": "self"
             }
         },
         "php_unit_test_class_requires_covers": false,

@@ -70,3 +70,5 @@ End pattern: (?<!\\)(?:\\\\)*" not found for "string" opened at line 2, column 9
 ```bash
 composer check   # pint, phpstan (level max), phpunit
 ```
+
+What changed in each version: [releases](https://github.com/EugeneErg/string-parser/releases).
